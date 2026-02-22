@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Catálogo completo de las obras de R.F. Kuang con sinopsis y datos de publicación">
     <title>Obras de R.F. Kuang | Blog</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="./src/audio-libro.png">
 </head>
 <body>
     <header>
@@ -18,59 +17,67 @@
             <li><a href="index.html">Inicio</a></li>
             <li><a href="biografia.html">Biografía</a></li>
             <li><a href="obras.html" class="active">Obras</a></li>
-            <li><a href="index.html#contacto">Contacto</a></li>
         </ul>
     </nav>
 
     <main>
         <h2>Bibliografía completa</h2>
         
-        <section id="poppy-war" class="obra-detalle">
+        <section>
             <h3>📖 Trilogía de la Amapola</h3>
             
-            <article class="libro">
-                <img src="images/poppy-war.jpg" alt="Portada de La guerra de la amapola">
-                <div class="info-libro">
+            <article>
+                <img src="./src/guerra-amapola-1.jpg" alt="Portada de La guerra de la amapola" title="La guerra de la amapola">
+                <div>
                     <h4>La guerra de la amapola (2018)</h4>
                     <p><strong>Sinopsis:</strong> Rin, una huérfana de una provincia pobre, logra entrar en la academia militar de Sinegard, la más élite del imperio. Allí descubre que posee un poder shamánico que la conecta con los dioses. Cuando estalla la guerra, deberá decidir hasta dónde está dispuesta a llegar para salvar a su pueblo.</p>
                     <p><strong>Premios:</strong> Finalista del Premio Compton Crook, Finalista del Premio Mundial de Fantasía</p>
                 </div>
             </article>
 
-            <article class="libro">
-                <img src="images/republic-dragon.jpg" alt="Portada de La república del dragón">
-                <div class="info-libro">
+            <article>
+                <img src="./src/rep-dragon.jpg" alt="Portada de La república del dragón" title="La república del dragón">
+                <div>
                     <h4>La república del dragón (2019)</h4>
                     <p><strong>Sinopsis:</strong> Tras los eventos de la primera guerra, Rin lucha por encontrar su lugar en un país devastado. Mientras las facciones políticas luchan por el poder, ella deberá enfrentarse a los fantasmas de su pasado y a nuevas amenazas.</p>
                 </div>
             </article>
 
-            <article class="libro">
-                <img src="images/god-fire.jpg" alt="Portada de El dios en llamas">
-                <div class="info-libro">
+            <article>
+                <img src="./src/dios en llamas.jpg" alt="Portada de El dios en llamas" title="El dios en llamas">
+                <div>
                     <h4>El dios en llamas (2020)</h4>
                     <p><strong>Sinopsis:</strong> El desenlace de la trilogía. Rin se enfrenta a su destino final mientras las naciones de Nikan se preparan para la batalla definitiva.</p>
                 </div>
             </article>
         </section>
 
-        <section id="babel" class="obra-detalle">
+        <section>
             <h3>📖 Novelas independientes</h3>
             
             <article class="libro">
-                <img src="images/babel.jpg" alt="Portada de Babel">
-                <div class="info-libro">
+                <img src="./src/babel.jpg" alt="Portada de Babel" title="Babel">
+                <div>
                     <h4>Babel (2022)</h4>
                     <p><strong>Sinopsis:</strong> En 1830, un niño de Cantón es llevado a Londres y entrenado en el Instituto Real de Traducción de Oxford, conocido como Babel. Allí descubre que la traducción no es solo un arte, sino una poderosa forma de magia que sostiene al Imperio Británico. Pronto deberá elegir entre su lealtad a Babel y la lucha anticolonial.</p>
                     <p><strong>Premios:</strong> Premio Nébula 2022, Premio BSFA, Finalista del Hugo y el Locus</p>
                 </div>
             </article>
 
-            <article id="yellowface" class="libro">
-                <img src="images/yellowface.jpg" alt="Portada de Yellowface">
-                <div class="info-libro">
+            <article>
+                <img src="./src/yellowface.jpg" alt="Portada de Yellowface" title="Yellowface">
+                <div>
                     <h4>Yellowface (2023)</h4>
                     <p><strong>Sinopsis:</strong> June Hayward es una escritora blanca y mediocre cuya amiga, la exitosa autora china Athena Liu, muere en un accidente. June roba el manuscrito inédito de Athena sobre los trabajadores chinos en la Primera Guerra Mundial y lo publica como suyo. Lo que sigue es una sátira mordaz sobre la industria editorial, el racismo y la apropiación cultural.</p>
+                    <p><strong>Reconocimientos:</strong> Bestseller #1 del New York Times, Mejor libro del año según Time, NPR y The Washington Post</p>
+                </div>
+            </article>
+
+            <article>
+                <img src="./src/catabasis.jpg" alt="Portada de Catábasis" title="Catábasis">
+                <div>
+                    <h4>Catábasis (2025)</h4>
+                    <p><strong>Sinopsis:</strong> Esta nueva novela de fantasía dark academia de R. F. Kuang, la autora superventas número 1 de Babel y Amarilla, nos presenta a dos estudiantes que deben dejar a un lado su rivalidad y viajar al infierno para salvar el alma de su profesor… quizá a costa de perder las suyas.</p>
                     <p><strong>Reconocimientos:</strong> Bestseller #1 del New York Times, Mejor libro del año según Time, NPR y The Washington Post</p>
                 </div>
             </article>
@@ -78,12 +85,12 @@
 
         <section class="formulario-sugerencias">
             <h3>📝 ¿Qué libro deberíamos reseñar a continuación?</h3>
-            <form action="#" method="post">
+            <form>
                 <label for="nombre">Tu nombre:</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Ej. María García" required>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. María García">
                 
                 <label for="email">Tu email:</label>
-                <input type="email" id="email" name="email" placeholder="maria@email.com" required>
+                <input type="email" id="email" name="email" placeholder="maria@email.com">
                 
                 <label for="libro">Libro sugerido:</label>
                 <select id="libro" name="libro">
@@ -103,7 +110,7 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Blog de R.F. Kuang - Proyecto de HTML para GitHub Pages</p>
+        <p>Lizeth67 | 2026 Blog de R.F. Kuang </p>
     </footer>
 </body>
 </html>
