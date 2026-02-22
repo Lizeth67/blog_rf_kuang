@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo completo de las obras de R.F. Kuang con sinopsis y datos de publicación">
+    <title>Obras de R.F. Kuang | Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>📚 Blog de R.F. Kuang</h1>
+        <p>Explora todas las obras de la autora</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biografia.html">Biografía</a></li>
+            <li><a href="obras.html" class="active">Obras</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Bibliografía completa</h2>
+        
+        <section id="poppy-war" class="obra-detalle">
+            <h3>📖 Trilogía de la Amapola</h3>
+            
+            <article class="libro">
+                <img src="images/poppy-war.jpg" alt="Portada de La guerra de la amapola">
+                <div class="info-libro">
+                    <h4>La guerra de la amapola (2018)</h4>
+                    <p><strong>Sinopsis:</strong> Rin, una huérfana de una provincia pobre, logra entrar en la academia militar de Sinegard, la más élite del imperio. Allí descubre que posee un poder shamánico que la conecta con los dioses. Cuando estalla la guerra, deberá decidir hasta dónde está dispuesta a llegar para salvar a su pueblo.</p>
+                    <p><strong>Premios:</strong> Finalista del Premio Compton Crook, Finalista del Premio Mundial de Fantasía</p>
+                </div>
+            </article>
+
+            <article class="libro">
+                <img src="images/republic-dragon.jpg" alt="Portada de La república del dragón">
+                <div class="info-libro">
+                    <h4>La república del dragón (2019)</h4>
+                    <p><strong>Sinopsis:</strong> Tras los eventos de la primera guerra, Rin lucha por encontrar su lugar en un país devastado. Mientras las facciones políticas luchan por el poder, ella deberá enfrentarse a los fantasmas de su pasado y a nuevas amenazas.</p>
+                </div>
+            </article>
+
+            <article class="libro">
+                <img src="images/god-fire.jpg" alt="Portada de El dios en llamas">
+                <div class="info-libro">
+                    <h4>El dios en llamas (2020)</h4>
+                    <p><strong>Sinopsis:</strong> El desenlace de la trilogía. Rin se enfrenta a su destino final mientras las naciones de Nikan se preparan para la batalla definitiva.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="babel" class="obra-detalle">
+            <h3>📖 Novelas independientes</h3>
+            
+            <article class="libro">
+                <img src="images/babel.jpg" alt="Portada de Babel">
+                <div class="info-libro">
+                    <h4>Babel (2022)</h4>
+                    <p><strong>Sinopsis:</strong> En 1830, un niño de Cantón es llevado a Londres y entrenado en el Instituto Real de Traducción de Oxford, conocido como Babel. Allí descubre que la traducción no es solo un arte, sino una poderosa forma de magia que sostiene al Imperio Británico. Pronto deberá elegir entre su lealtad a Babel y la lucha anticolonial.</p>
+                    <p><strong>Premios:</strong> Premio Nébula 2022, Premio BSFA, Finalista del Hugo y el Locus</p>
+                </div>
+            </article>
+
+            <article id="yellowface" class="libro">
+                <img src="images/yellowface.jpg" alt="Portada de Yellowface">
+                <div class="info-libro">
+                    <h4>Yellowface (2023)</h4>
+                    <p><strong>Sinopsis:</strong> June Hayward es una escritora blanca y mediocre cuya amiga, la exitosa autora china Athena Liu, muere en un accidente. June roba el manuscrito inédito de Athena sobre los trabajadores chinos en la Primera Guerra Mundial y lo publica como suyo. Lo que sigue es una sátira mordaz sobre la industria editorial, el racismo y la apropiación cultural.</p>
+                    <p><strong>Reconocimientos:</strong> Bestseller #1 del New York Times, Mejor libro del año según Time, NPR y The Washington Post</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="formulario-sugerencias">
+            <h3>📝 ¿Qué libro deberíamos reseñar a continuación?</h3>
+            <form action="#" method="post">
+                <label for="nombre">Tu nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. María García" required>
+                
+                <label for="email">Tu email:</label>
+                <input type="email" id="email" name="email" placeholder="maria@email.com" required>
+                
+                <label for="libro">Libro sugerido:</label>
+                <select id="libro" name="libro">
+                    <option value="poppy-war">La guerra de la amapola</option>
+                    <option value="republic-dragon">La república del dragón</option>
+                    <option value="god-fire">El dios en llamas</option>
+                    <option value="babel">Babel</option>
+                    <option value="yellowface">Yellowface</option>
+                </select>
+                
+                <label for="comentario">¿Por qué deberíamos reseñarlo?</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe tus razones aquí..."></textarea>
+                
+                <button type="submit">Enviar sugerencia</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blog de R.F. Kuang - Proyecto de HTML para GitHub Pages</p>
+    </footer>
+</body>
+</html>
